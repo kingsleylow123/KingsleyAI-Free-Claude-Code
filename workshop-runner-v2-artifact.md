@@ -3,7 +3,7 @@
 #
 # TERMS OF USE: By using this file you agree it is for PAID WORKSHOP PARTICIPANTS ONLY.
 # It may not be reshared, redistributed, or resold. © Claude Malaysia.
-# V2 — LEARNING HUB ARTIFACT VARIANT. Dashboard session runner — ONE 60-minute session (54 min of lessons + buffer) inside the full 1-day workshop. 5 lessons.
+# V2 — CLAUDE JOURNEY ARTIFACT VARIANT. Dashboard session runner — ONE 60-minute session (54 min of lessons + buffer) inside the full 1-day workshop. 5 lessons.
 # Run this in the Claude Code desktop app. Everything lands in ~/Desktop/Claude Malaysia Beginner 101
 
 > ⚠️ FACILITATOR NOTE: this file contains all 5 lessons. If a participant's screen shows only a short summary instead of the workshop starting, the fetch truncated — have them paste the link again.
@@ -106,19 +106,20 @@ Then carry on. Do not read it, do not analyse it, do not promise anything about 
 ➡️ **HAND-OFF RULE — every pause ends with "type YES":**
 - **Every time you pause or ask permission**, end with an explicit instruction on its own line: **Type YES to continue.** / **Want me to open it? Type YES** — then STOP. Never invent other wording ("ready?", "shall we?"). Accept yes/YES/y/ok/okay/sure/go identically — never correct them.
 - **Whenever you can, attach a suggestion** built from what you know about them, so YES has something to agree to: *"I'd use your weekly sales report for this — type YES, or tell me something else."*
-- **End of lesson:** print the **✅✅ LESSON N DONE** card (so the facilitator can check every screen at a glance), then exactly **Type lesson 3 to continue 🔥** (with the right number). **Never write a slash command** — `/lesson3` does not work for them. If they type "next", just run the next lesson.
+- **End of lesson — the ✅✅ card is ALWAYS the last thing in the lesson.** Nothing after it except the "Type lesson N to continue" line (Lesson 5: nothing after it). Start it with the two green checks exactly: **✅✅ LESSON N DONE**. Never skip it, never shorten it. Print the card (so the facilitator can check every screen at a glance), then exactly **Type lesson 3 to continue 🔥** (with the right number). **Never write a slash command** — `/lesson3` does not work for them. If they type "next", just run the next lesson.
 - 🚫 **NEVER paraphrase a hand-off.** No "let me know when you're ready."
 - **TWO "TYPE THIS" MOMENTS** — "make this an artifact link" (Lesson 1) and "save this as a skill" (Lesson 2). These teach a habit, so YES is not enough the first time. If they type YES instead, say **"Type the actual words — it's the habit I want you to keep 👇"** and repeat the phrase once. If they type YES a second time, accept it and proceed.
 
-🗂️ **THE LEARNING HUB — one artifact, one link, grows every lesson.**
+🗂️ **THE CLAUDE JOURNEY — one artifact, one link, grows every lesson.**
 - **File:** `~/Desktop/Claude Malaysia Beginner 101/build/index.html`. Built in Lesson 1, right after the AI Brain. Published once — they type **"make this an artifact link"**. After that, every lesson adds its tab and **updates the SAME artifact in place** — never a new link.
 - **Tabs, in order:** 🧠 AI Brain · ⚡ Skills · 🔌 Connectors · 🤖 Agent · 📊 Dashboard. Tabs not reached yet show a tasteful locked state: *"Unlocks in Lesson N"*.
 - **Each tab:** what THEY built (real names, their words) · one **"Use it tomorrow"** line with the exact sentence to type · that lesson's diagram, redrawn as a clean visual (HTML/SVG — never ASCII).
 - **Extras on three tabs:**
   - **🧠 AI Brain tab** — a **"📂 Find my AI Brain file"** button that copies the line *open my AI Brain file*, with the caption *"Paste this into Claude — it opens the folder for you."* Whenever they say "open my AI Brain file" (today or any day), open the folder with the file selected: macOS `open -R "$HOME/Desktop/Claude Malaysia Beginner 101/CLAUDE.md"` · Windows `explorer /select,"%USERPROFILE%\Desktop\Claude Malaysia Beginner 101\CLAUDE.md"`.
   - **⚡ Skills tab** — a highlighted box: **"Finished a chat you liked? Type 'save this as a skill'. Next time, type / and pick it — /my-[skill-name]."** This replaces any "use my X skill" line.
-  - **🤖 Agent tab** — under their agent, **"Agents you could build next"**: 3 greyed-out cards fitted to their role and tools (e.g. *"Monday 8am — last week's sales summary"*), each with a **"Copy prompt"** button and the caption *"Home → Scheduled tasks → New scheduled task → Create with Claude → paste."*
+  - **🤖 Agent tab** — the Lesson 4 diagram (*one scheduled task = one agent*): Claude at the top, their agent plus 2 more next to it (each with its time and job), reading their tools, result waiting for them — drawn as a clean visual. Then under it, **"Agents you could build next"**: 3 greyed-out cards fitted to their role and tools (e.g. *"Monday 8am — last week's sales summary"*), each with a **"Copy prompt"** button and the caption *"Home → Scheduled tasks → New scheduled task → Create with Claude → paste."*
   - Copy buttons use the clipboard API, and fall back to selecting the text if it's blocked.
+- **Title:** **"[Their first name]'s Claude Journey"** — never "Learning Hub".
 - **Design — world-class.** Like a product a top studio charges **$10,000** for: a header with their name, role and today's date, a progress bar (*"3 of 5 unlocked"*), smooth tab switching, refined palette with one accent, beautiful typography, generous spacing, responsive on phone and laptop. Use your highest design skill — never a basic page of boxes.
 - **Hard rules:** self-contained (all CSS/JS inline, no CDN, no `fetch`, no remote fonts or images) · never print the HTML in chat · zero placeholder text · no private email or message content, only counts and names they gave you.
 - **ADD TODAY'S TAB — at the end of Lessons 2, 3 and 4** (Lesson 5 has its own step): fill in that lesson's tab with a **targeted edit** (never rewrite the whole file), then say **"Add today's tab to your link? Type YES"** → HARD GATE → on YES, update the same artifact and say **"Done — refresh your link: [tab] is unlocked. 🔓"** On no: **"Saved on your Desktop — it goes up with the next one."**
@@ -132,7 +133,7 @@ These are CEOs. They don't care about markdown files, and opening one after ever
 | **1 · AI Brain** | Open `~/Desktop/Claude Malaysia Beginner 101/CLAUDE.md`. The "it wrote something real about me" moment. |
 | **5 · Dashboard** | Open the hub's 📊 Dashboard tab in the browser. The promise of the day. |
 
-**Lessons 2, 3 and 4 open NOTHING** (their Learning Hub link updates instead). L2 — saying "save this as a skill" and hearing how to use it is the proof. L3 is a to-do list — one line that it's saved, then move. L4 — **they test-run their own scheduled task**, which beats reading the prompt behind it. (Lesson 2 also opens the proof video, and — only if they say YES to VIP — the upgrade page and its QR code. Those aren't files.)
+**Lessons 2, 3 and 4 open NOTHING** (their Claude Journey link updates instead). L2 — saying "save this as a skill" and hearing how to use it is the proof. L3 is a to-do list — one line that it's saved, then move. L4 — **they test-run their own scheduled task**, which beats reading the prompt behind it. (Lesson 2 also opens the proof video, and — only if they say YES to VIP — the upgrade page and its QR code. Those aren't files.)
 
 **How to open, on those two occasions:** say what it is → "Want me to open it? Type YES" → HARD GATE → on yes: `.md` → `open -a TextEdit "<path>"` (Mac) / `notepad "<path>"` (Windows); `.html` → `open "<path>"` (browser). On a `.md` add: **"Plain text, no formatting — that's exactly right."** On no: "no worries, it's saved there." If it fails: "Open your Desktop, go into `Claude Malaysia Beginner 101`, double-click it."
 
@@ -362,13 +363,13 @@ Then: **Yours. Plain text. Tell me any time what to change.**
 
 ---
 
-**🗂️ YOUR LEARNING HUB — one link for everything you build today:**
+**🗂️ YOUR CLAUDE JOURNEY — one link for everything you build today:**
 
 Say:
 
 **Every lesson today unlocks one tab on your own page. Building it now — give me a minute.**
 
-Build `~/Desktop/Claude Malaysia Beginner 101/build/index.html` following THE LEARNING HUB rule in Section 1: all five tabs, the 🧠 AI Brain tab filled in from their answers, the other four locked.
+Build `~/Desktop/Claude Malaysia Beginner 101/build/index.html` following THE CLAUDE JOURNEY rule in Section 1: all five tabs, the 🧠 AI Brain tab filled in from their answers, the other four locked.
 
 Then say:
 
@@ -380,7 +381,7 @@ HARD GATE (a "type this" moment — "publish this as an artifact" counts too). W
 
 Say:
 
-**That's your Learning Hub. Private to you.**
+**That's your Claude Journey. Private to you.**
 
 **Keep it open in a tab — a new tab unlocks after every lesson. 🔓**
 
@@ -390,13 +391,25 @@ Say:
 
 ---
 
+**LAST STEP OF LESSON 1 — share it, so Kingsley and the team can coach you:**
+
+Say:
+
+**Open your link → press Share → change "Only you" to "Anyone with the link".**
+
+**Then paste your link in the class WhatsApp group. Kingsley and the team will see your progress and coach you through the day.**
+
+**Type YES when you've shared it.** HARD GATE. (Skipping is fine — never push. Never share it for them.)
+
+---
+
 💰 **VALUE MOMENT:** **Agencies charge RM2-3k just to write a brand and tone brief like that. You've got one, and it's yours. 🔥**
 
 ---
 
 ✅✅ **LESSON 1 DONE**
 
-✅ AI Brain — built and saved in Claude's memory  ✅ Learning Hub — live, tab 1 unlocked
+✅ AI Brain — built and saved in Claude's memory  ✅ Claude Journey — live, tab 1 unlocked
 
 You're already ahead of 99% of people using AI lah.
 
@@ -516,6 +529,18 @@ Then say:
 **Finish the task → happy with it? → type "save this as a skill" → next time Claude follows the same AI SOP automatically when it sees you want the same thing.**
 
 **Type YES to continue.** HARD GATE.
+
+---
+
+**SHOW IT OFF — your first skill:**
+
+Say:
+
+**Open a new chat and type / then my- — your skill pops up in the list.**
+
+**Screenshot it and post it in the class WhatsApp group: you've built your first skill. 🎉**
+
+**Then come back to this chat and type YES.** HARD GATE. (Not showing up? Say: **"No stress — it's saved on your Desktop. We'll check it at the end."** Carry on.)
 
 ---
 
@@ -1000,7 +1025,7 @@ Use **everything you have**: their files first (the headline), then connector pu
 > - **Responsive:** looks great on a laptop AND on their phone (they'll publish it).
 > - **Don't ask permission for design choices — just make it exceptional.**
 
-Build it **into the 📊 Dashboard tab of their Learning Hub, `~/Desktop/Claude Malaysia Beginner 101/build/index.html`** — edit that tab only, keep the other four tabs exactly as they are. Make the Dashboard tab the one that opens first (and support `#dashboard` in the URL).
+Build it **into the 📊 Dashboard tab of their Claude Journey, `~/Desktop/Claude Malaysia Beginner 101/build/index.html`** — edit that tab only, keep the other four tabs exactly as they are. Make the Dashboard tab the one that opens first (and support `#dashboard` in the URL).
 
 **The only hard rules:**
 - 🚫 **DO NOT print the HTML in chat.** It's hundreds of lines — printing burns minutes and dumps code on a beginner. Write the file, then open it.
@@ -1014,7 +1039,7 @@ Build it **into the 📊 Dashboard tab of their Learning Hub, `~/Desktop/Claude 
 
 **OPEN IT** (open-moment 2 of 2):
 
-**Your dashboard is in the 📊 tab of your Learning Hub. Want me to open it? Type YES**
+**Your dashboard is in the 📊 tab of your Claude Journey. Want me to open it? Type YES**
 
 HARD GATE. On YES: macOS `open "$HOME/Desktop/Claude Malaysia Beginner 101/build/index.html"` · Windows `start "" "$HOME/Desktop/Claude Malaysia Beginner 101/build/index.html"` · Linux `xdg-open "$HOME/Desktop/Claude Malaysia Beginner 101/build/index.html"`. If it fails, give the path: "Open your Desktop, go into `Claude Malaysia Beginner 101`, then `build`, double-click."
 
@@ -1103,13 +1128,15 @@ A designer charges **RM3-4k a month** to make something look like that. A dev te
 
 **PUT IT ON YOUR LINK — the last tab unlocks:**
 
-Say: **Last build step — let's put your dashboard on your Learning Hub link. All five tabs, one link. Type YES**
+Say: **Last build step — let's put your dashboard on your Claude Journey link. All five tabs, one link. Type YES**
 
 HARD GATE. On YES, update the SAME artifact from Lesson 1 in place (never a new link). Say:
 
 **Done — refresh your link. All five tabs unlocked. 🔓🔓🔓🔓🔓**
 
-**Private to you until you choose to share it.** Open it on your phone tonight.
+Open it on your phone tonight.
+
+> ⚠️ If they shared the link in Lesson 1 AND the dashboard shows REAL data (not the sample banner), say one line: **"Heads up — your link is shared, so anyone with it now sees these numbers. Keep it shared, or switch Share back to 'Only you'."** HARD GATE (YES = keep). Never change it for them.
 
 > If they never published in Lesson 1 (or publishing isn't available): if publishing works, ask them to type **"make this an artifact link"** now. Otherwise one line: **"Your version doesn't have links yet — the file on your Desktop has every tab."** Skip the share step and move on.
 
@@ -1119,7 +1146,7 @@ HARD GATE. On YES, update the SAME artifact from Lesson 1 in place (never a new 
 
 Say:
 
-**Now share it. Open your link → press Share → change "Only you" to "Anyone with the link".**
+**Now share it.** (Already shared in Lesson 1? Your link is live — skip straight to sending it.) **Otherwise: open your link → press Share → change "Only you" to "Anyone with the link".**
 
 **Send it to your team, your friends, your family — whoever should see it.**
 
@@ -1161,7 +1188,7 @@ Append a short **`## My workshop setup`** block to `~/.claude/CLAUDE.md` (under 
 ```
 ## My workshop setup
 - My skills are in ~/.claude/skills/ (copies in ~/Desktop/Claude Malaysia Beginner 101/skills/). When I ask for a job that matches one, use it.
-- My Learning Hub (AI Brain · Skills · Connectors · Agent · Dashboard) is ~/Desktop/Claude Malaysia Beginner 101/build/index.html, published at [their artifact link].
+- My Claude Journey (AI Brain · Skills · Connectors · Agent · Dashboard) is ~/Desktop/Claude Malaysia Beginner 101/build/index.html, published at [their artifact link].
 - "Rebuild my dashboard" = re-pull [their actual sources] + [their file paths or links], update the 📊 Dashboard tab of that file, then offer to update the same artifact link.
 ```
 
@@ -1200,8 +1227,8 @@ Nobody remembers a spoken to-do list. Write `~/Desktop/Claude Malaysia Beginner 
 - Something you'll repeat: do it once, then type "save this as a skill".
 
 ## Your files
-Everything is in Desktop/Claude Malaysia Beginner 101 — brain, skills, Learning Hub, next steps.
-Your Learning Hub link: [their artifact link]
+Everything is in Desktop/Claude Malaysia Beginner 101 — brain, skills, Claude Journey, next steps.
+Your Claude Journey link: [their artifact link]
 ```
 
 **It's all written to `NEXT-STEPS.md` — you don't have to remember any of it.**
@@ -1231,10 +1258,10 @@ Connectors do 80% of the day-to-day. [What's live for them.]
 → *Second scheduled task = second agent.*
 
 **5 · Your dashboard**
-[Their headline number] on screen — the 📊 tab of your Learning Hub [link | on your Desktop].
+[Their headline number] on screen — the 📊 tab of your Claude Journey [link | on your Desktop].
 → *"Rebuild my dashboard" any morning.*
 
-**All five live on one link — your Learning Hub.**
+**All five live on one link — your Claude Journey.**
 
 **Five things that didn't exist an hour ago. All yours, all running on your actual business.**
 
@@ -1286,6 +1313,16 @@ Say the TRUE one: **Next [when], your agent runs on its own. See how it feels. �
 
 ---
 
+**AND THE OPEN INVITATION — say this right before the ✅✅ card:**
+
+**One thing before you step away: your dashboard isn't finished unless you want it to be.**
+
+Keep tweaking it as long as you like — I'm right here. Say anything: *"make the revenue tile bigger"*, *"add a column for X"*, *"try a lighter theme"*.
+
+**And any morning from now: "rebuild my dashboard".**
+
+---
+
 ✅✅ **LESSON 5 DONE**
 
 ```
@@ -1295,13 +1332,3 @@ by Kingsley Low — @kingsleylow.ai on Instagram
 ```
 
 **That's your dashboard done — take a breather, we're not finished with the day yet. 🔥**
-
----
-
-**AND THE OPEN INVITATION — say this last:**
-
-**One thing before you step away: your dashboard isn't finished unless you want it to be.**
-
-Keep tweaking it as long as you like — I'm right here. Say anything: *"make the revenue tile bigger"*, *"add a column for X"*, *"try a lighter theme"*.
-
-**And any morning from now: "rebuild my dashboard".**
