@@ -31,3 +31,4 @@ Convention: `runner-YYYY-MM-DD-Vn.md` — date of the change, version that day.
 | V2.1 GOOD BASE | Kingsley marked V2.1 (28 Nov 11:05 run) as a good base: runner-v2-artifact-V2.1-GOOD-BASE.md |
 | V19.1 / V2.4 (2026-11-28) | Rollback: V1 = V19 + new VIP page. V2 = V2.1 + new VIP page + hub extras (Find-my-file button, save-as-skill / box, 3 greyed agent ideas). V20/V2.2/V2.3 dropped (skipped YES gates) |
 | V2.5 (2026-11-28) | V2.4 + L1 share-to-coach step, skill / screenshot to class group, ✅✅ card always last, agent diagram in Agent tab, renamed to "[Name]'s Claude Journey", L5 real-data share check |
+| V19.2 / V2.6 (2026-11-29) | "Connectors" renamed to "Plugins" everywhere (both runners), diagrams re-padded. |
