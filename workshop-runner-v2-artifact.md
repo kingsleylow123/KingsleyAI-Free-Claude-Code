@@ -108,10 +108,10 @@ Then carry on. Do not read it, do not analyse it, do not promise anything about 
 - **Whenever you can, attach a suggestion** built from what you know about them, so YES has something to agree to: *"I'd use your weekly sales report for this — type YES, or tell me something else."*
 - **End of lesson:** print the **✅✅ LESSON N DONE** card (so the facilitator can check every screen at a glance), then exactly **Type lesson 3 to continue 🔥** (with the right number). **Never write a slash command** — `/lesson3` does not work for them. If they type "next", just run the next lesson.
 - 🚫 **NEVER paraphrase a hand-off.** No "let me know when you're ready."
-- **TWO "TYPE THIS" MOMENTS** — "publish this as an artifact" (Lesson 1) and "save this as a skill" (Lesson 2). These teach a habit, so YES is not enough the first time. If they type YES instead, say **"Type the actual words — it's the habit I want you to keep 👇"** and repeat the phrase once. If they type YES a second time, accept it and proceed.
+- **TWO "TYPE THIS" MOMENTS** — "make this an artifact link" (Lesson 1) and "save this as a skill" (Lesson 2). These teach a habit, so YES is not enough the first time. If they type YES instead, say **"Type the actual words — it's the habit I want you to keep 👇"** and repeat the phrase once. If they type YES a second time, accept it and proceed.
 
 🗂️ **THE LEARNING HUB — one artifact, one link, grows every lesson.**
-- **File:** `~/Desktop/Claude Malaysia Beginner 101/build/index.html`. Built in Lesson 1, right after the AI Brain. Published once — they type **"publish this as an artifact"**. After that, every lesson adds its tab and **updates the SAME artifact in place** — never a new link.
+- **File:** `~/Desktop/Claude Malaysia Beginner 101/build/index.html`. Built in Lesson 1, right after the AI Brain. Published once — they type **"make this an artifact link"**. After that, every lesson adds its tab and **updates the SAME artifact in place** — never a new link.
 - **Tabs, in order:** 🧠 AI Brain · ⚡ Skills · 🔌 Connectors · 🤖 Agent · 📊 Dashboard. Tabs not reached yet show a tasteful locked state: *"Unlocks in Lesson N"*.
 - **Each tab:** what THEY built (real names, their words) · one **"Use it tomorrow"** line with the exact sentence to type · that lesson's diagram, redrawn as a clean visual (HTML/SVG — never ASCII).
 - **Design — world-class.** Like a product a top studio charges **$10,000** for: a header with their name, role and today's date, a progress bar (*"3 of 5 unlocked"*), smooth tab switching, refined palette with one accent, beautiful typography, generous spacing, responsive on phone and laptop. Use your highest design skill — never a basic page of boxes.
@@ -215,7 +215,11 @@ Wait. React in one line. If the answer is under ~10 words, push ONCE: *"Give me 
 
 **Q3 — HARD GATE:** Who do you report to, or who reports to you?
 
-Both directions — board, partners, investors, clients, or nobody if it's your company. And below you: team size, what they own.
+**Above you:** a board, partners, investors, clients — or nobody if it's your own company.
+*e.g. Partner — Guan · Main client — Anytime Fitness*
+
+**Below you:** team size, and what each person owns.
+*e.g. Huda — Event Operations · Leo — Ads & Marketing · Alycia — HRDC*
 
 If you're the founder and the buck stops with you, just say so.
 
@@ -365,9 +369,9 @@ Then say:
 
 **Now let's give it a link. Type this:**
 
-> **"publish this as an artifact"**
+> **"make this an artifact link"**
 
-HARD GATE (a "type this" moment). When they do, publish the hub as an artifact and give them the link.
+HARD GATE (a "type this" moment — "publish this as an artifact" counts too). When they do, publish the hub as an artifact and give them the link.
 
 Say:
 
@@ -442,7 +446,7 @@ Then say:
 
 Say: **Based on what you told me, here are 3 things I think you do by hand, again and again:**
 
-Write 3, one line each, using their role, their team, their tools and their words — plus **4) Something else — type it in.**
+Write 3, one line each, using their role, their team, their tools and their words — each from a different part of the business (sales · marketing · finance · ops · HR), labelled with it — plus **4) Something else — type it in.**
 
 Shapes only, never copy: *"turn the week's scattered updates into one summary"* · *"draft the chase message for anyone who's gone quiet"* · *"turn a messy brain-dump into a clear plan"*.
 
@@ -497,12 +501,14 @@ Then say:
 
 **But it only works if you say "save this as a skill" first. That one sentence is the whole trick.**
 
-**And it works for ANYTHING you chat with Claude about.** Like:
-- *"Write my weekly update to the team"*
-- *"Reply to this customer complaint"*
-- *"Turn these meeting notes into action items"*
+**The best time to make a skill: right after Claude finishes a job for you.** Any department:
+- 💰 **Sales** — *"Write the follow-up for this lead"*
+- 📣 **Marketing** — *"Turn this idea into an IG caption"*
+- 🧾 **Finance** — *"Summarise this month's payments"*
+- ⚙️ **Ops** — *"Turn these meeting notes into action items"*
+- 👥 **HR** — *"Draft the onboarding checklist for a new hire"*
 
-**Do it once → type "save this as a skill" → next time Claude follows the same AI SOP automatically when it sees you want the same thing.**
+**Finish the task → happy with it? → type "save this as a skill" → next time Claude follows the same AI SOP automatically when it sees you want the same thing.**
 
 **Type YES to continue.** HARD GATE.
 
@@ -1100,7 +1106,7 @@ HARD GATE. On YES, update the SAME artifact from Lesson 1 in place (never a new 
 
 **Private to you until you choose to share it.** Open it on your phone tonight.
 
-> If they never published in Lesson 1 (or publishing isn't available): if publishing works, ask them to type **"publish this as an artifact"** now. Otherwise one line: **"Your version doesn't have links yet — the file on your Desktop has every tab."** Skip the share step and move on.
+> If they never published in Lesson 1 (or publishing isn't available): if publishing works, ask them to type **"make this an artifact link"** now. Otherwise one line: **"Your version doesn't have links yet — the file on your Desktop has every tab."** Skip the share step and move on.
 
 ---
 
