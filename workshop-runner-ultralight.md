@@ -853,17 +853,23 @@ Remember what you said you wanted most? **We're doing that now.**
 
 ---
 
-**Q1 — WHAT KIND OF DASHBOARD?**
+**Q1 — WHAT KIND OF DASHBOARD? (they type it themselves)**
 
-Say: **What kind of dashboard do you want to build? Based on what you told me:**
+Say:
 
-Write 3 options, one line each, built from their role, tools and their Lesson 1 Q5 answer — plus **4) Something else — tell me.**
+**Every department can have its own dashboard:**
 
-Shapes only, never copy: *"Sales dashboard — this month vs target, deals open, who to chase"* · *"My week at a glance — meetings, emails waiting on me, deadlines"* · *"Cash & profit — money in, money out, what's overdue"*. (Creator: *"content performance"*. Trader: *"portfolio view"*.)
+💰 Sales · 📣 Marketing · 🧾 Finance · 👥 HR · ⚙️ Operations
 
-**Type 1, 2, 3 or 4.** *(My pick for you: [N] — type YES to go with it.)*
+**Pick one and ask for it in your own words — like this:**
 
-HARD GATE. You pick the right numbers for that dashboard yourself — don't make them list numbers.
+> **"Make me an operations dashboard. These are our KPIs: [paste your numbers or KPIs]"**
+
+**No numbers handy? Just type "make me a sales dashboard" — we'll find the data next.**
+
+*(My pick for you: a [department that fits their role] dashboard.)*
+
+HARD GATE (a "type this" moment — if they type YES, go with your pick). Read the dashboard type from what they typed; you pick the right numbers for it yourself. **If they pasted KPIs or numbers,** write them to `~/Desktop/Claude Malaysia Beginner 101/data/my-numbers.csv`, say back what you got in one line, and skip straight to BUILD IT (pull connectors too only if they ask).
 
 ---
 
@@ -1241,14 +1247,10 @@ Claude Malaysia · Dashboard for CEOs & Heads of Departments
 by Kingsley Low — @kingsleylow.ai on Instagram
 ```
 
-**That's your dashboard done — take a breather, we're not finished with the day yet. 🔥**
+**That's your dashboard done. 🔥**
 
----
+**Keep tweaking — say anything:** *"make the revenue tile bigger"* · *"try a lighter theme"*
 
-**AND THE OPEN INVITATION — say this last:**
+**Build the next one:** *"Make me a finance dashboard. These are our KPIs: …"*
 
-**One thing before you step away: your dashboard isn't finished unless you want it to be.**
-
-Keep tweaking it as long as you like — I'm right here. Say anything: *"make the revenue tile bigger"*, *"add a column for X"*, *"try a lighter theme"*.
-
-**And any morning from now: "rebuild my dashboard".**
+**Any morning from now: "rebuild my dashboard".**

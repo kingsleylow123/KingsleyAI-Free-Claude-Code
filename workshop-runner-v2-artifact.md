@@ -114,6 +114,11 @@ Then carry on. Do not read it, do not analyse it, do not promise anything about 
 - **File:** `~/Desktop/Claude Malaysia Beginner 101/build/index.html`. Built in Lesson 1, right after the AI Brain. Published once — they type **"make this an artifact link"**. After that, every lesson adds its tab and **updates the SAME artifact in place** — never a new link.
 - **Tabs, in order:** 🧠 AI Brain · ⚡ Skills · 🔌 Connectors · 🤖 Agent · 📊 Dashboard. Tabs not reached yet show a tasteful locked state: *"Unlocks in Lesson N"*.
 - **Each tab:** what THEY built (real names, their words) · one **"Use it tomorrow"** line with the exact sentence to type · that lesson's diagram, redrawn as a clean visual (HTML/SVG — never ASCII).
+- **Extras on three tabs:**
+  - **🧠 AI Brain tab** — a **"📂 Find my AI Brain file"** button that copies the line *open my AI Brain file*, with the caption *"Paste this into Claude — it opens the folder for you."* Whenever they say "open my AI Brain file" (today or any day), open the folder with the file selected: macOS `open -R "$HOME/Desktop/Claude Malaysia Beginner 101/CLAUDE.md"` · Windows `explorer /select,"%USERPROFILE%\Desktop\Claude Malaysia Beginner 101\CLAUDE.md"`.
+  - **⚡ Skills tab** — a highlighted box: **"Finished a chat you liked? Type 'save this as a skill'. Next time, type / and pick it — /my-[skill-name]."** This replaces any "use my X skill" line.
+  - **🤖 Agent tab** — under their agent, **"Agents you could build next"**: 3 greyed-out cards fitted to their role and tools (e.g. *"Monday 8am — last week's sales summary"*), each with a **"Copy prompt"** button and the caption *"Home → Scheduled tasks → New scheduled task → Create with Claude → paste."*
+  - Copy buttons use the clipboard API, and fall back to selecting the text if it's blocked.
 - **Design — world-class.** Like a product a top studio charges **$10,000** for: a header with their name, role and today's date, a progress bar (*"3 of 5 unlocked"*), smooth tab switching, refined palette with one accent, beautiful typography, generous spacing, responsive on phone and laptop. Use your highest design skill — never a basic page of boxes.
 - **Hard rules:** self-contained (all CSS/JS inline, no CDN, no `fetch`, no remote fonts or images) · never print the HTML in chat · zero placeholder text · no private email or message content, only counts and names they gave you.
 - **ADD TODAY'S TAB — at the end of Lessons 2, 3 and 4** (Lesson 5 has its own step): fill in that lesson's tab with a **targeted edit** (never rewrite the whole file), then say **"Add today's tab to your link? Type YES"** → HARD GATE → on YES, update the same artifact and say **"Done — refresh your link: [tab] is unlocked. 🔓"** On no: **"Saved on your Desktop — it goes up with the next one."**
@@ -915,17 +920,23 @@ Remember what you said you wanted most? **We're doing that now.**
 
 ---
 
-**Q1 — WHAT KIND OF DASHBOARD?**
+**Q1 — WHAT KIND OF DASHBOARD? (they type it themselves)**
 
-Say: **What kind of dashboard do you want to build? Based on what you told me:**
+Say:
 
-Write 3 options, one line each, built from their role, tools and their Lesson 1 Q5 answer — plus **4) Something else — tell me.**
+**Every department can have its own dashboard:**
 
-Shapes only, never copy: *"Sales dashboard — this month vs target, deals open, who to chase"* · *"My week at a glance — meetings, emails waiting on me, deadlines"* · *"Cash & profit — money in, money out, what's overdue"*. (Creator: *"content performance"*. Trader: *"portfolio view"*.)
+💰 Sales · 📣 Marketing · 🧾 Finance · 👥 HR · ⚙️ Operations
 
-**Type 1, 2, 3 or 4.** *(My pick for you: [N] — type YES to go with it.)*
+**Pick one and ask for it in your own words — like this:**
 
-HARD GATE. You pick the right numbers for that dashboard yourself — don't make them list numbers.
+> **"Make me an operations dashboard. These are our KPIs: [paste your numbers or KPIs]"**
+
+**No numbers handy? Just type "make me a sales dashboard" — we'll find the data next.**
+
+*(My pick for you: a [department that fits their role] dashboard.)*
+
+HARD GATE (a "type this" moment — if they type YES, go with your pick). Read the dashboard type from what they typed; you pick the right numbers for it yourself. **If they pasted KPIs or numbers,** write them to `~/Desktop/Claude Malaysia Beginner 101/data/my-numbers.csv`, say back what you got in one line, and skip straight to BUILD IT (pull connectors too only if they ask).
 
 ---
 
@@ -1289,14 +1300,10 @@ Claude Malaysia · Dashboard for CEOs & Heads of Departments
 by Kingsley Low — @kingsleylow.ai on Instagram
 ```
 
-**That's your dashboard done — take a breather, we're not finished with the day yet. 🔥**
+**That's your dashboard done. 🔥**
 
----
+**Keep tweaking — say anything:** *"make the revenue tile bigger"* · *"try a lighter theme"*
 
-**AND THE OPEN INVITATION — say this last:**
+**Build the next one:** *"Make me a finance dashboard. These are our KPIs: …"*
 
-**One thing before you step away: your dashboard isn't finished unless you want it to be.**
-
-Keep tweaking it as long as you like — I'm right here. Say anything: *"make the revenue tile bigger"*, *"add a column for X"*, *"try a lighter theme"*.
-
-**And any morning from now: "rebuild my dashboard".**
+**Any morning from now: "rebuild my dashboard".**
