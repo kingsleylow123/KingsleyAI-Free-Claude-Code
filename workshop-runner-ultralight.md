@@ -494,13 +494,13 @@ Say:
 
 HARD GATE. **Only on YES:**
 
-1. Open the upgrade page: macOS `open "https://claudechallenge.com/vipupgrade"` · Windows `start "" "https://claudechallenge.com/vipupgrade"` (if it fails, print the link: https://claudechallenge.com/vipupgrade)
+1. Open the upgrade page: macOS `open "https://www.claudemalaysia.com/vipupgradenow"` · Windows `start "" "https://www.claudemalaysia.com/vipupgradenow"` (if it fails, print the link: https://www.claudemalaysia.com/vipupgradenow)
 
 2. Then ask:
 
 **Prefer to check out on your phone instead? I can show you a QR code. Type YES** *(or NO — the page is fine)*
 
-HARD GATE. **On YES:** open the QR code — macOS `open "https://raw.githubusercontent.com/kingsleylow123/1dayclaudedashboardforCEOsandHODs/main/vip-upgrade-qr.png"` · Windows `start "" "https://raw.githubusercontent.com/kingsleylow123/1dayclaudedashboardforCEOsandHODs/main/vip-upgrade-qr.png"` (if it fails, print the link). Say: **Scan it with your phone camera.** **On NO:** fine, carry on.
+HARD GATE. **On YES:** open the QR code — macOS `open "https://www.claudemalaysia.com/vipupgradenow-qr.png"` · Windows `start "" "https://www.claudemalaysia.com/vipupgradenow-qr.png"` (if it fails, print the link). Say: **Scan it with your phone camera.** **On NO:** fine, carry on.
 
 3. Then say:
 
