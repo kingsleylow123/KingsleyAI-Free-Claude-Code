@@ -29,3 +29,4 @@ Convention: `runner-YYYY-MM-DD-Vn.md` — date of the change, version that day.
 | V20 / V2.2 (2026-11-28) | L5: department dashboards, they type the ask ("Make me an operations dashboard. These are our KPIs: ..."); shorter close. V2 hub: Find-my-AI-Brain button, skill / box, 3 greyed agent ideas with Copy prompt |
 | V21 / V2.3 (2026-11-28) | VIP step now opens claudemalaysia.com/vipupgradenow (own Stripe) and its QR |
 | V2.1 GOOD BASE | Kingsley marked V2.1 (28 Nov 11:05 run) as a good base: runner-v2-artifact-V2.1-GOOD-BASE.md |
+| V19.1 / V2.4 (2026-11-28) | Rollback: V1 = V19 + new VIP page. V2 = V2.1 + new VIP page + hub extras (Find-my-file button, save-as-skill / box, 3 greyed agent ideas). V20/V2.2/V2.3 dropped (skipped YES gates) |
